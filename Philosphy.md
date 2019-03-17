@@ -30,4 +30,4 @@ Every artifact needs to satisfy a small set of requirements to be considered suc
 Given the requirements, it is therefore possible to have two different artifacts dealing with the same subject but targeting different audiences.
 
 ## Authoring process
-The life
+The life of
